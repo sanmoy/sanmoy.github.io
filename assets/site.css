@@ -129,7 +129,9 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(60,40,1
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .soon-card { border: 1.5px dashed var(--dash); border-radius: 14px; padding: 28px; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 14px; background: repeating-linear-gradient(135deg, var(--card) 0 18px, #F7F0E2 18px 36px); }
 a.soon-card:hover { color: var(--ink); border-color: var(--coral); }
-.soon-card .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+/* Badge sits on its own line above the title, so it never squeezes or wraps, at any width. */
+.soon-card .top { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 10px; }
+.soon-card .chip { white-space: nowrap; }
 .soon-card h3 { font-family: var(--sans); font-size: 22px; color: var(--ink); }
 .soon-card .cta { font-weight: 600; color: var(--navy); }
 
