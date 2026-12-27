@@ -38,7 +38,7 @@ p { margin: 0; }
 .site-header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
 .site-header .wrap { height: 68px; display: flex; align-items: center; gap: 32px; }
 .brand { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 700; font-size: 20px; color: var(--navy); text-decoration: none; white-space: nowrap; }
-.brand svg { width: 34px; height: 30px; flex: none; }
+.brand img { width: 25px; height: 32px; flex: none; }
 .nav { display: flex; align-items: center; gap: 8px; flex: 1; }
 .nav > a, .nav-games > button { font: 500 15px var(--sans); color: var(--ink); text-decoration: none; background: none; border: 0; padding: 10px 12px; cursor: pointer; border-radius: 8px; }
 .nav > a:hover, .nav-games > button:hover { background: var(--paper); color: var(--ink); }
