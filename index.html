@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=20261227b">
+<link rel="stylesheet" href="/assets/site.css?v=20261227c">
 </head>
 <body>
 
@@ -50,9 +50,15 @@
       </div>
     </div>
     <div class="hero-art">
-      <a class="zen" href="/games/zen-triangle/"><img src="/assets/img/zen-play.jpg" alt="Zen Triangle: pieces filling the triangle board, one green piece left to place" width="960" height="543"></a>
-      <a class="cc" href="/games/chinese-checkers/"><img src="/assets/img/chinese-checkers.jpg" alt="Chinese Checkers board in the wood theme" width="960" height="600"></a>
-      <a class="ttt" href="/games/tic-tac-toe/"><img src="/assets/img/twist.jpg" alt="Tic Tac Twist mid-game, with blocked squares striped" width="960" height="600"></a>
+      <a href="/games/zen-triangle/" style="background: var(--zen-tint)" aria-label="Zen Triangle">
+        <svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L70 42 L26 42 Z" fill="#F2AB1E"/><path d="M26 42 L48 80 L4 80 Z" fill="#63B8EE"/><path d="M70 42 L92 80 L48 80 Z" fill="#C92200"/><path d="M26 42 L70 42 L48 80 Z" fill="#7FB069"/></svg>
+      </a>
+      <a href="/games/chinese-checkers/" style="background: var(--cc-tint)" aria-label="Chinese Checkers">
+        <svg viewBox="0 0 90 90" aria-hidden="true"><path d="M45 4 L57 25 L82 25 L70 45 L82 66 L57 66 L45 86 L33 66 L8 66 L20 45 L8 25 L33 25 Z" fill="#C98D4F" stroke="#8A5A2B" stroke-width="2"/><circle cx="45" cy="14" r="4" fill="#FFC21A"/><circle cx="40" cy="22" r="4" fill="#FFC21A"/><circle cx="50" cy="22" r="4" fill="#FFC21A"/><circle cx="45" cy="76" r="4" fill="#2F6BFF"/><circle cx="40" cy="68" r="4" fill="#2F6BFF"/><circle cx="50" cy="68" r="4" fill="#2F6BFF"/></svg>
+      </a>
+      <a href="/games/tic-tac-toe/" style="background: var(--ttt-tint)" aria-label="Tic-Tac-Toe family">
+        <svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M28 6 L28 74 M52 6 L52 74 M6 28 L74 28 M6 52 L74 52" stroke="#1F3A5F" stroke-width="3" stroke-linecap="round"/><path d="M10 10 L22 22 M22 10 L10 22" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/><circle cx="40" cy="40" r="7" stroke="#D9603B" stroke-width="3.5"/><path d="M58 58 L70 70 M70 58 L58 70" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/></svg>
+      </a>
     </div>
   </div>
 </section>
@@ -62,7 +68,7 @@
     <div class="section-head"><h2>Games</h2><span class="muted">Play free in your browser</span></div>
     <div class="grid-4">
       <a class="card zen" href="/games/zen-triangle/">
-        <div class="card-media"><img src="/assets/img/zen-play.jpg" alt="Zen Triangle board mid-game" loading="lazy" width="960" height="543"></div>
+        <div class="card-media"><img src="/assets/img/zen-play.jpg" alt="Zen Triangle board mid-game" loading="lazy" width="960" height="600"></div>
         <div class="card-body"><h3>Zen Triangle</h3><p>Fit 12 colourful pieces into a triangle. 337 stages.</p>
           <div class="chips"><span class="chip chip-zen">Browser</span><span class="chip chip-zen chrome-only">Chrome</span></div></div>
       </a>
@@ -124,6 +130,6 @@
   <div class="wrap"><span>© 2026 Nascent Software</span><span><a href="mailto:contact@nascentsoftware.com">contact@nascentsoftware.com</a></span></div>
 </footer>
 
-<script src="/assets/site.js?v=20261227b"></script>
+<script src="/assets/site.js?v=20261227c"></script>
 </body>
 </html>
