@@ -20,6 +20,31 @@
     gamesBtn.setAttribute('aria-expanded', String(open));
   });
 
+  // Menu links to a part of a page (Mobile apps, Open source, About): underline the one you are on,
+  // close the phone menu, and light up the card it lands on so the click visibly does something.
+  var inPage = header.querySelectorAll('.nav > a[href*="#"]');
+  function syncCurrent() {
+    if (!location.hash) return;
+    var match = null;
+    inPage.forEach(function (a) { if (a.pathname === location.pathname && a.hash === location.hash) match = a; });
+    if (!match) return;
+    header.querySelectorAll('.nav > a[aria-current]').forEach(function (a) { a.removeAttribute('aria-current'); });
+    match.setAttribute('aria-current', 'location');
+  }
+  function flash(hash) {
+    var el = hash && document.getElementById(hash.slice(1));
+    if (!el || !el.classList.contains('ws-card')) return;
+    el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+  }
+  inPage.forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (header.classList.contains('menu-open')) { header.classList.remove('menu-open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+      if (a.pathname === location.pathname) setTimeout(function () { syncCurrent(); flash(a.hash); }, 0);
+    });
+  });
+  window.addEventListener('hashchange', syncCurrent);
+  syncCurrent(); flash(location.hash);
+
   // Close the Games menu on outside click or Escape.
   document.addEventListener('click', function (e) {
     if (games && !games.contains(e.target) && !header.classList.contains('menu-open')) {

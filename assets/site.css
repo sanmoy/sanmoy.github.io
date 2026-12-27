@@ -43,7 +43,7 @@ p { margin: 0; }
 .nav { display: flex; align-items: center; gap: 8px; flex: 1; }
 .nav > a, .nav-games > button { font: 500 15px var(--sans); color: var(--ink); text-decoration: none; background: none; border: 0; padding: 10px 12px; cursor: pointer; border-radius: 8px; }
 .nav > a:hover, .nav-games > button:hover { background: var(--paper); color: var(--ink); }
-.nav [aria-current="page"], .nav-games.current > button { color: var(--navy); box-shadow: inset 0 -2px 0 var(--coral); border-radius: 0; }
+.nav > a[aria-current], .nav-games.current > button { color: var(--navy); box-shadow: inset 0 -2px 0 var(--coral); border-radius: 0; }
 .nav-games { position: relative; }
 .nav-games > button::after { content: ' ▾'; font-size: 12px; }
 .mega { position: absolute; left: -12px; top: calc(100% + 13px); width: 720px; background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--coral); border-radius: 0 0 14px 14px; box-shadow: 0 14px 30px rgba(60,40,10,.14); padding: 20px; display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -67,7 +67,7 @@ p { margin: 0; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 68px; background: var(--card); border-bottom: 1px solid var(--line); box-shadow: 0 14px 30px rgba(60,40,10,.14); flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 16px; max-height: calc(100vh - 68px); overflow-y: auto; }
   .site-header.menu-open .nav { display: flex; }
   .nav > a, .nav-games > button { font-size: 17px; padding: 14px 8px; text-align: left; width: 100%; }
-  .nav [aria-current="page"], .nav-games.current > button { box-shadow: none; font-weight: 700; }
+  .nav > a[aria-current], .nav-games.current > button { box-shadow: none; font-weight: 700; }
   .mega, .nav-games:hover .mega, .nav-games:focus-within .mega { position: static; width: auto; display: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 8px; grid-template-columns: 1fr; gap: 8px; }
   .nav-games.open .mega { display: grid; }
   .mega::before { display: none; }
@@ -152,6 +152,8 @@ a.soon-card:hover { color: var(--ink); border-color: var(--coral); }
 .page-hero .lead { font-size: 20px; color: var(--muted); }
 .page-hero .note { font-size: 14px; color: var(--muted); }
 .page-hero .media { flex: 1 1 420px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+.page-hero .media.art { flex: 0 1 440px; margin: 0 auto; border: 6px solid var(--card); border-radius: 28px; box-shadow: 0 0 0 2px var(--zen), 0 22px 44px rgba(143, 90, 0, .22); transform: rotate(-2deg); transition: transform .3s; }
+.page-hero .media.art:hover { transform: rotate(0deg) scale(1.02); }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .steps .n { font-family: var(--serif); font-size: 44px; font-weight: 700; line-height: 1; }
 .steps h3 { font-family: var(--sans); font-size: 18px; color: var(--ink); margin: 10px 0 6px; }
@@ -189,6 +191,8 @@ a.soon-card:hover { color: var(--ink); border-color: var(--coral); }
 .ws-card h2 { font-size: 26px; }
 .ws-card .tbd { padding: 14px 0; border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); color: var(--muted); }
 .ws-card .btn { align-self: flex-start; }
+.ws-card.flash { animation: card-flash 1.6s ease-out; }
+@keyframes card-flash { 0%, 35% { border-color: var(--coral); box-shadow: 0 0 0 4px rgba(217, 96, 59, .22); } 100% { border-color: var(--line); box-shadow: 0 0 0 4px rgba(217, 96, 59, 0); } }
 .meanwhile { display: flex; gap: 32px; flex-wrap: wrap; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 26px 30px; }
 .meanwhile > div { flex: 1 1 260px; }
 .meanwhile a { font-weight: 600; }
@@ -209,6 +213,7 @@ a.soon-card:hover { color: var(--ink); border-color: var(--coral); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card, .hero-art a { transition: none; }
+  .card, .hero-art a, .page-hero .media.art { transition: none; }
+  .ws-card.flash { animation: none; }
   a.card:hover, .hero-art a:hover { transform: none; }
 }
