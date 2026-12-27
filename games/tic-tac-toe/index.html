@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tic-Tac-Toe family · Twist, Revenge, Hex and Tri · Nascent Software</title>
+<meta name="description" content="Tic-tac-toe with a twist: bigger boards, four in a row, and you can't play next to your opponent's last move. Four free variants.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261227a">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Nascent Software home">
+      <svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L70 42 L26 42 Z" fill="#F2AB1E"/><path d="M26 42 L48 80 L4 80 Z" fill="#63B8EE"/><path d="M70 42 L92 80 L48 80 Z" fill="#D9603B"/><path d="M26 42 L70 42 L48 80 Z" fill="#1F3A5F"/></svg>
+      Nascent Software
+    </a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <div class="nav-games current">
+        <button type="button" aria-expanded="false" aria-controls="games-menu">Games</button>
+        <div class="mega" id="games-menu">
+          <a class="mega-col zen" href="/games/zen-triangle/"><span class="kind">Puzzle</span><strong>Zen Triangle</strong><span>337 stages · browser &amp; Chrome</span></a>
+          <a class="mega-col cc" href="/games/chinese-checkers/"><span class="kind">Board</span><strong>Chinese Checkers</strong><span>vs computer · browser &amp; Chrome</span></a>
+          <a class="mega-col ttt" href="/games/tic-tac-toe/"><span class="kind">Tic-Tac-Toe family</span><strong>All variants →</strong><span>Twist · Revenge · Hex · Tri</span></a>
+          <div class="mega-foot">Next game: in the workshop</div>
+        </div>
+      </div>
+      <a href="/workshop/#apps">Mobile apps</a>
+      <a href="/workshop/#open-source">Open source</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="accent-bar" style="background: var(--coral)"></div>
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/#games">Games</a><span aria-hidden="true">/</span><span aria-current="page">Tic-Tac-Toe family</span></nav></div>
+<section class="page-hero" style="padding-bottom: 40px">
+  <div class="wrap">
+    <div class="text" style="max-width: 780px">
+      <h1>Tic-tac-toe, with a twist.</h1>
+      <p class="lead">Same X and O, bigger boards, four in a row. One rule changes everything: <strong style="color: var(--ink)">you can't play next to your opponent's last move.</strong> Player 2 gets one lifeline to break it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0">
+  <div class="wrap">
+    <div class="grid-4">
+      <div class="card ttt variant">
+        <div class="card-media" style="padding: 18px"><svg viewBox="0 0 200 200" role="img" aria-label="4 by 4 board"><defs><pattern id="h1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#EFE7D8"/><rect width="3" height="6" fill="#DCCFB8"/></pattern></defs><rect x="6.0" y="6.0" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M14.1 14.1 L40.4 40.4 M40.4 14.1 L14.1 40.4" stroke="#1F3A5F" stroke-width="6.0" stroke-linecap="round"/><rect x="54.5" y="6.0" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="103.0" y="6.0" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="151.5" y="6.0" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="6.0" y="54.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="54.5" y="54.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="103.0" y="54.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="124.2" cy="75.8" r="12.8" fill="none" stroke="#D9603B" stroke-width="5.5"/><rect x="151.5" y="54.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="6.0" y="103.0" width="42.5" height="42.5" rx="6.0" fill="url(#h1)" stroke="#E2D7C3"/><rect x="54.5" y="103.0" width="42.5" height="42.5" rx="6.0" fill="url(#h1)" stroke="#E2D7C3"/><rect x="103.0" y="103.0" width="42.5" height="42.5" rx="6.0" fill="url(#h1)" stroke="#E2D7C3"/><rect x="151.5" y="103.0" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="172.8" cy="124.2" r="12.8" fill="none" stroke="#D9603B" stroke-width="5.5"/><rect x="6.0" y="151.5" width="42.5" height="42.5" rx="6.0" fill="url(#h1)" stroke="#E2D7C3"/><rect x="54.5" y="151.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M62.6 159.6 L88.9 185.9 M88.9 159.6 L62.6 185.9" stroke="#1F3A5F" stroke-width="6.0" stroke-linecap="round"/><rect x="103.0" y="151.5" width="42.5" height="42.5" rx="6.0" fill="url(#h1)" stroke="#E2D7C3"/><rect x="151.5" y="151.5" width="42.5" height="42.5" rx="6.0" fill="#EFE7D8" stroke="#E2D7C3"/></svg></div>
+        <div class="card-body"><h3>Tic Tac Twist</h3><p>The original: a tight, tactical 4×4 board. Three computer levels.</p><a class="btn btn-primary" href="/tictactwist/">▶ Play</a></div>
+      </div>
+      <div class="card ttt variant">
+        <div class="card-media" style="padding: 18px"><svg viewBox="0 0 200 200" role="img" aria-label="5 by 5 board"><defs><pattern id="h2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#EFE7D8"/><rect width="3" height="6" fill="#DCCFB8"/></pattern></defs><rect x="6.0" y="6.0" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="44.8" y="6.0" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="83.6" y="6.0" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="122.4" y="6.0" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="161.2" y="6.0" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="177.6" cy="22.4" r="9.8" fill="none" stroke="#D9603B" stroke-width="4.3"/><rect x="6.0" y="44.8" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="44.8" y="44.8" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M51.0 51.0 L71.4 71.4 M71.4 51.0 L51.0 71.4" stroke="#1F3A5F" stroke-width="4.6" stroke-linecap="round"/><rect x="83.6" y="44.8" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="122.4" y="44.8" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="161.2" y="44.8" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="6.0" y="83.6" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="44.8" y="83.6" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="83.6" y="83.6" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M89.8 89.8 L110.2 110.2 M110.2 89.8 L89.8 110.2" stroke="#1F3A5F" stroke-width="4.6" stroke-linecap="round"/><rect x="122.4" y="83.6" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="161.2" y="83.6" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="6.0" y="122.4" width="32.8" height="32.8" rx="4.6" fill="url(#h2)" stroke="#E2D7C3"/><rect x="44.8" y="122.4" width="32.8" height="32.8" rx="4.6" fill="url(#h2)" stroke="#E2D7C3"/><rect x="83.6" y="122.4" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="122.4" y="122.4" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="138.8" cy="138.8" r="9.8" fill="none" stroke="#D9603B" stroke-width="4.3"/><rect x="161.2" y="122.4" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="6.0" y="161.2" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M12.2 167.4 L32.6 187.8 M32.6 167.4 L12.2 187.8" stroke="#1F3A5F" stroke-width="4.6" stroke-linecap="round"/><rect x="44.8" y="161.2" width="32.8" height="32.8" rx="4.6" fill="url(#h2)" stroke="#E2D7C3"/><rect x="83.6" y="161.2" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="122.4" y="161.2" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/><rect x="161.2" y="161.2" width="32.8" height="32.8" rx="4.6" fill="#EFE7D8" stroke="#E2D7C3"/></svg></div>
+        <div class="card-body"><h3>Tic Tac Revenge</h3><p>5×5. The computer is very strong, but X can force a win. Find it.</p><a class="btn btn-primary" href="/tictacrevenge/">▶ Play</a></div>
+      </div>
+      <div class="card ttt variant">
+        <div class="card-media" style="padding: 18px"><svg viewBox="0 0 183 164" role="img" aria-label="Hexagon board of 37 holes"><defs><pattern id="h3" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#EFE7D8"/><rect width="3" height="6" fill="#DCCFB8"/></pattern></defs><circle cx="18.0" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="30.2" cy="103.1" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="42.5" cy="124.4" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="54.8" cy="145.7" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="30.2" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="42.5" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="54.8" cy="103.1" r="11.5" fill="url(#h3)" stroke="#E2D7C3"/><circle cx="67.0" cy="124.4" r="11.5" fill="url(#h3)" stroke="#E2D7C3"/><circle cx="79.2" cy="145.7" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="42.5" cy="39.3" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="54.8" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="67.0" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="79.2" cy="103.1" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M72.1 96.0 L86.4 110.2 M86.4 96.0 L72.1 110.2" stroke="#1F3A5F" stroke-width="3.2" stroke-linecap="round"/><circle cx="91.5" cy="124.4" r="11.5" fill="url(#h3)" stroke="#E2D7C3"/><circle cx="103.8" cy="145.7" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="54.8" cy="18.0" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="67.0" cy="39.3" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="79.2" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="91.5" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><path d="M84.4 74.7 L98.6 89.0 M98.6 74.7 L84.4 89.0" stroke="#1F3A5F" stroke-width="3.2" stroke-linecap="round"/><circle cx="103.8" cy="103.1" r="11.5" fill="url(#h3)" stroke="#E2D7C3"/><circle cx="116.0" cy="124.4" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="128.2" cy="145.7" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="79.2" cy="18.0" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="91.5" cy="39.3" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="103.8" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="103.8" cy="60.6" r="6.9" fill="none" stroke="#D9603B" stroke-width="3.0"/><circle cx="116.0" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="128.2" cy="103.1" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="140.5" cy="124.4" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="103.8" cy="18.0" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="116.0" cy="39.3" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="128.2" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="140.5" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="140.5" cy="81.8" r="6.9" fill="none" stroke="#D9603B" stroke-width="3.0"/><circle cx="152.8" cy="103.1" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="128.2" cy="18.0" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="140.5" cy="39.3" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="152.8" cy="60.6" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/><circle cx="165.0" cy="81.8" r="11.5" fill="#EFE7D8" stroke="#E2D7C3"/></svg><span class="chip chip-soon badge">Preview</span></div>
+        <div class="card-body"><h3>Tic Tac Hex</h3><p>A hexagon of 37 holes, three directions to line up.</p><a class="btn btn-primary" href="/tictachex/">▶ Play</a></div>
+      </div>
+      <div class="card ttt variant">
+        <div class="card-media" style="padding: 18px"><svg viewBox="-4 -4 200 174" role="img" aria-label="Triangle board of 36 triangles"><defs><pattern id="h4" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#EFE7D8"/><rect width="3" height="6" fill="#DCCFB8"/></pattern></defs><polygon points="96.0,2.2 81.9,26.6 110.1,26.6" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="80.0,29.9 65.9,54.3 94.1,54.3" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="81.9,28.8 110.1,28.8 96.0,53.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="112.0,29.9 97.9,54.3 126.1,54.3" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="64.0,57.6 49.9,82.0 78.1,82.0" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="65.9,56.5 94.1,56.5 80.0,80.9" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><path d="M74.0 58.7 L86.0 70.6 M86.0 58.7 L74.0 70.6" stroke="#1F3A5F" stroke-width="2.7" stroke-linecap="round"/><polygon points="96.0,57.6 81.9,82.0 110.1,82.0" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="97.9,56.5 126.1,56.5 112.0,80.9" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="128.0,57.6 113.9,82.0 142.1,82.0" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="48.0,85.4 33.9,109.7 62.1,109.7" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="49.9,84.2 78.1,84.2 64.0,108.6" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="80.0,85.4 65.9,109.7 94.1,109.7" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><path d="M74.0 95.7 L86.0 107.6 M86.0 95.7 L74.0 107.6" stroke="#1F3A5F" stroke-width="2.7" stroke-linecap="round"/><polygon points="81.9,84.2 110.1,84.2 96.0,108.6" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="112.0,85.4 97.9,109.7 126.1,109.7" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="113.9,84.2 142.1,84.2 128.0,108.6" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="144.0,85.4 129.9,109.7 158.1,109.7" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="32.0,113.1 17.9,137.5 46.1,137.5" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="33.9,112.0 62.1,112.0 48.0,136.3" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="64.0,113.1 49.9,137.5 78.1,137.5" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="65.9,112.0 94.1,112.0 80.0,136.3" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="96.0,113.1 81.9,137.5 110.1,137.5" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><circle cx="96.0" cy="129.3" r="5.8" fill="none" stroke="#D9603B" stroke-width="2.5"/><polygon points="97.9,112.0 126.1,112.0 112.0,136.3" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="128.0,113.1 113.9,137.5 142.1,137.5" fill="url(#h4)" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="129.9,112.0 158.1,112.0 144.0,136.3" fill="url(#h4)" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="160.0,113.1 145.9,137.5 174.1,137.5" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="16.0,140.8 1.9,165.2 30.1,165.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="17.9,139.7 46.1,139.7 32.0,164.1" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="48.0,140.8 33.9,165.2 62.1,165.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="49.9,139.7 78.1,139.7 64.0,164.1" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="80.0,140.8 65.9,165.2 94.1,165.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="81.9,139.7 110.1,139.7 96.0,164.1" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="112.0,140.8 97.9,165.2 126.1,165.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><circle cx="112.0" cy="157.0" r="5.8" fill="none" stroke="#D9603B" stroke-width="2.5"/><polygon points="113.9,139.7 142.1,139.7 128.0,164.1" fill="url(#h4)" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="144.0,140.8 129.9,165.2 158.1,165.2" fill="url(#h4)" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="145.9,139.7 174.1,139.7 160.0,164.1" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/><polygon points="176.0,140.8 161.9,165.2 190.1,165.2" fill="#EFE7D8" stroke="#E2D7C3" stroke-linejoin="round"/></svg><span class="chip chip-soon badge">Preview</span></div>
+        <div class="card-body"><h3>Tic Tac Tri</h3><p>A triangle of 36 triangles. Touching by a corner counts too.</p><a class="btn btn-primary" href="/tictactri/">▶ Play</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="wrap">
+    <div class="section-head"><h2>Compare</h2><span class="muted">Every variant: 4 in a row wins, X goes first, O has one lifeline.</span></div>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th scope="col" style="width: 22%">Game</th><th scope="col" style="width: 22%">Board</th><th scope="col" style="width: 34%">"Next to" means</th><th scope="col" style="width: 22%">Status</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="/tictactwist/">Tic Tac Twist</a></th><td>4×4 squares</td><td>Touching, even diagonally</td><td><span class="chip chip-ttt">Live</span></td></tr>
+          <tr><th scope="row"><a href="/tictacrevenge/">Tic Tac Revenge</a></th><td>5×5 squares</td><td>Touching, even diagonally</td><td><span class="chip chip-ttt">Live</span></td></tr>
+          <tr><th scope="row"><a href="/tictachex/">Tic Tac Hex</a></th><td>37-hole hexagon</td><td>Any touching hole (up to 6)</td><td><span class="chip chip-soon">Preview</span></td></tr>
+          <tr><th scope="row"><a href="/tictactri/">Tic Tac Tri</a></th><td>36 triangles</td><td>By an edge or a corner (up to 12)</td><td><span class="chip chip-soon">Preview</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="next-variant">
+      <div><h2 style="font-size: 22px">Next variant</h2><p class="muted" style="margin-top: 6px">In the workshop. Tell us which board you'd like to see.</p></div>
+      <a class="btn btn-ghost" href="mailto:contact@nascentsoftware.com?subject=Tic-tac-toe%20variant%20idea">Suggest a board</a>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top: 0"><div class="wrap"><div class="section-head"><h2 style="font-size: 24px">More games</h2></div><div class="more"><a href="/games/zen-triangle/">Zen Triangle →</a><a href="/games/chinese-checkers/">Chinese Checkers →</a><a href="/">All projects →</a></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><span>© 2026 Nascent Software</span><span><a href="mailto:contact@nascentsoftware.com">contact@nascentsoftware.com</a></span></div>
+</footer>
+
+<script src="/assets/site.js?v=20261227a"></script>
+</body>
+</html>

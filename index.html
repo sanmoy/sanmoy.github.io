@@ -1,82 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0FL4KNG3EN"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-0FL4KNG3EN');
-    </script>
-    <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1">
-    <title>Zen Triangle - A Classic Triangle Puzzle Game</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nascent Software · Games and tools, made with care</title>
+<meta name="description" content="Free puzzle and board games you can play in your browser: Zen Triangle, Chinese Checkers and the Tic-Tac-Toe family. Mobile apps and open-source tools coming soon.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261227a">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <img src="mouse.png" alt="Mouse Playing Puzzle" class="main-img">
-            <h1>Classic Triangle Puzzle Game</h1>
-        </header>
-        <section class="cta-section">
-            <a href="/zen-triangle-web/" target="_blank" class="cta-button">
-                <img src="play.png" alt="Play in Browser" class="chrome-store-img">
-            </a>
-        </section>
-        <section class="description">
-            <h2>Overview</h2>
-            <p>
-                At Nascent Software, we craft thoughtful and entertaining mobile games designed to spark joy and challenge your mind. We're excited to introduce "Zen Triangle," our latest puzzle game—now ready for you to play!
-                <br><br>
-                "Zen Triangle" is a timeless puzzle for everyone. The gameplay is vibrant, intuitive, and engaging.
-                <br><br>
-                Inspired by a classic Chinese puzzle, this unique game is perfect for all ages, from 8 to 80.
-                <br><br>
-                The rules are simple: assemble 12 colorful pieces to complete a triangle. You can rotate, flip, and move the pieces to find their correct positions.
-                <br><br>
-                Play the tutorial to master the basic moves, then dive into the main game. With 350 stages, "Zen Triangle" will keep you thinking for months!
-                <br><br>
-                This addictive logic puzzle is a great way for parents and kids to play together. It’s both educational and fun—helping children learn how different objects fit together.
-            </p>
-        </section>
-        <section class="video-section">
-            <h2>Watch Gameplay</h2>
-            <div class="video-container">
-                <iframe width="560" height="385" src="https://www.youtube.com/embed/K3EBCu-Mw8E" title="Triangle Puzzle Gameplay" frameborder="0" allowfullscreen></iframe>
-            </div>
-        </section>
-        <section class="cta-section">
-            <a href="https://chromewebstore.google.com/detail/zen-triangle/mdcomemenjfgfkejfgghafldplfldeld" target="_blank" class="store-button">
-                <img src="chrome-store.png" alt="Get it on Chrome Web Store" class="chrome-store-img">
-            </a>
-        </section>
-        <footer>
-            <p>Contact: <a href="mailto:contact@nascentsoftware.com">contact@nascentsoftware.com</a></p>
-            <p><a href="https://www.linkedin.com/in/sanmoy/" target="_blank" rel="noopener noreferrer">Meet the Developer</a></p>
-        </footer>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Nascent Software home">
+      <svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L70 42 L26 42 Z" fill="#F2AB1E"/><path d="M26 42 L48 80 L4 80 Z" fill="#63B8EE"/><path d="M70 42 L92 80 L48 80 Z" fill="#D9603B"/><path d="M26 42 L70 42 L48 80 Z" fill="#1F3A5F"/></svg>
+      Nascent Software
+    </a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <div class="nav-games">
+        <button type="button" aria-expanded="false" aria-controls="games-menu">Games</button>
+        <div class="mega" id="games-menu">
+          <a class="mega-col zen" href="/games/zen-triangle/"><span class="kind">Puzzle</span><strong>Zen Triangle</strong><span>337 stages · browser &amp; Chrome</span></a>
+          <a class="mega-col cc" href="/games/chinese-checkers/"><span class="kind">Board</span><strong>Chinese Checkers</strong><span>vs computer · browser &amp; Chrome</span></a>
+          <a class="mega-col ttt" href="/games/tic-tac-toe/"><span class="kind">Tic-Tac-Toe family</span><strong>All variants →</strong><span>Twist · Revenge · Hex · Tri</span></a>
+          <div class="mega-foot">Next game: in the workshop</div>
+        </div>
+      </div>
+      <a href="/workshop/#apps">Mobile apps</a>
+      <a href="/workshop/#open-source">Open source</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="eyebrow">Nascent Software</div>
+      <h1>Small games and tools, made with care.</h1>
+      <p>Free puzzle and board games you can play in the browser today. Mobile apps and open-source desktop tools are on the way.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#games">Browse games</a>
+        <a class="btn btn-ghost" href="/workshop/">See what's coming</a>
+      </div>
     </div>
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            // Basic touch detection
-            var isMobileOS = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            // var isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-            if (isMobileOS) {
-                var storeButtons = document.querySelectorAll('.store-button'); // Get ALL elements with this class
+    <div class="hero-art">
+      <a href="/games/zen-triangle/" style="background: var(--zen-tint)" aria-label="Zen Triangle">
+        <svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L70 42 L26 42 Z" fill="#F2AB1E"/><path d="M26 42 L48 80 L4 80 Z" fill="#63B8EE"/><path d="M70 42 L92 80 L48 80 Z" fill="#C92200"/><path d="M26 42 L70 42 L48 80 Z" fill="#7FB069"/></svg>
+      </a>
+      <a href="/games/chinese-checkers/" style="background: var(--cc-tint)" aria-label="Chinese Checkers">
+        <svg viewBox="0 0 90 90" aria-hidden="true"><path d="M45 4 L57 25 L82 25 L70 45 L82 66 L57 66 L45 86 L33 66 L8 66 L20 45 L8 25 L33 25 Z" fill="#C98D4F" stroke="#8A5A2B" stroke-width="2"/><circle cx="45" cy="14" r="4" fill="#FFC21A"/><circle cx="40" cy="22" r="4" fill="#FFC21A"/><circle cx="50" cy="22" r="4" fill="#FFC21A"/><circle cx="45" cy="76" r="4" fill="#2F6BFF"/><circle cx="40" cy="68" r="4" fill="#2F6BFF"/><circle cx="50" cy="68" r="4" fill="#2F6BFF"/></svg>
+      </a>
+      <a href="/games/tic-tac-toe/" style="background: var(--ttt-tint)" aria-label="Tic-Tac-Toe family">
+        <svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M28 6 L28 74 M52 6 L52 74 M6 28 L74 28 M6 52 L74 52" stroke="#1F3A5F" stroke-width="3" stroke-linecap="round"/><path d="M10 10 L22 22 M22 10 L10 22" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/><circle cx="40" cy="40" r="7" stroke="#D9603B" stroke-width="3.5"/><path d="M58 58 L70 70 M70 58 L58 70" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
 
-                // Iterate over the NodeList and add the class to each button
-                storeButtons.forEach(function(button) {
-                    button.classList.add('hide-on-touch');
-                });
+<section class="section" id="games" style="padding-top: 24px">
+  <div class="wrap">
+    <div class="section-head"><h2>Games</h2><span class="muted">Play free in your browser</span></div>
+    <div class="grid-4">
+      <a class="card zen" href="/games/zen-triangle/">
+        <div class="card-media"><svg viewBox="0 0 96 84" aria-hidden="true"><path d="M48 4 L70 42 L26 42 Z" fill="#F2AB1E"/><path d="M26 42 L48 80 L4 80 Z" fill="#63B8EE"/><path d="M70 42 L92 80 L48 80 Z" fill="#C92200"/><path d="M26 42 L70 42 L48 80 Z" fill="#7FB069"/></svg></div>
+        <div class="card-body"><h3>Zen Triangle</h3><p>Fit 12 colourful pieces into a triangle. 337 stages.</p>
+          <div class="chips"><span class="chip chip-zen">Browser</span><span class="chip chip-zen chrome-only">Chrome</span></div></div>
+      </a>
+      <a class="card cc" href="/games/chinese-checkers/">
+        <div class="card-media"><img src="/assets/img/chinese-checkers.jpg" alt="Chinese Checkers board in the wood theme" loading="lazy" width="960" height="600"></div>
+        <div class="card-body"><h3>Chinese Checkers</h3><p>Race your marbles home. Five computer levels.</p>
+          <div class="chips"><span class="chip chip-cc">Browser</span><span class="chip chip-cc chrome-only">Chrome</span></div></div>
+      </a>
+      <a class="card ttt" href="/games/tic-tac-toe/">
+        <div class="card-media"><svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M28 6 L28 74 M52 6 L52 74 M6 28 L74 28 M6 52 L74 52" stroke="#1F3A5F" stroke-width="3" stroke-linecap="round"/><path d="M10 10 L22 22 M22 10 L10 22" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/><circle cx="40" cy="40" r="7" stroke="#D9603B" stroke-width="3.5"/><path d="M58 58 L70 70 M70 58 L58 70" stroke="#1F3A5F" stroke-width="3.5" stroke-linecap="round"/></svg></div>
+        <div class="card-body"><h3>Tic-Tac-Toe family</h3><p>Four twists on the classic: Twist, Revenge, Hex, Tri.</p>
+          <div class="chips"><span class="chip chip-ttt">4 variants</span></div></div>
+      </a>
+      <div class="card next">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#D9603B" stroke-width="1.8" aria-hidden="true"><path d="M12 5 L12 19 M5 12 L19 12"/></svg>
+        <strong>Next game</strong>
+        <span>In the workshop. New games land here first.</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-                var playInBrowserLink = document.querySelector('.cta-button');
+<section class="section band">
+  <div class="wrap">
+    <div class="section-head"><h2>In the workshop</h2><span class="muted">What we're building next</span></div>
+    <div class="grid-2">
+      <a class="soon-card" href="/workshop/#apps">
+        <div class="top"><h3>Mobile apps</h3><span class="chip chip-soon">Under construction</span></div>
+        <p class="muted">iOS and Android apps.</p>
+        <p class="muted" style="font-size: 14px">Details coming soon.</p>
+        <span class="cta">Get notified →</span>
+      </a>
+      <a class="soon-card" href="/workshop/#open-source">
+        <div class="top"><h3>Open-source desktop</h3><span class="chip chip-soon">Under construction</span></div>
+        <p class="muted">Free desktop tools, source on GitHub.</p>
+        <p class="muted" style="font-size: 14px">Details coming soon.</p>
+        <span class="cta">Follow along →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-                // Ensure the element was found before trying to modify it
-                if (playInBrowserLink) {
-                    playInBrowserLink.href = "/zen-triangle-touch/";
-                }
-            }
-        });
-        </script>
-    </body>
+<section class="section" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p class="muted">At Nascent Software we craft thoughtful, entertaining games that spark joy and challenge the mind: easy to pick up, hard to put down, good for all ages.</p>
+    </div>
+    <div>
+      <a href="mailto:contact@nascentsoftware.com">contact@nascentsoftware.com</a>
+      <a href="https://www.linkedin.com/in/sanmoy/" target="_blank" rel="noopener">Meet the developer</a>
+      <a href="https://github.com/sanmoy" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><span>© 2026 Nascent Software</span><span><a href="mailto:contact@nascentsoftware.com">contact@nascentsoftware.com</a></span></div>
+</footer>
+
+<script src="/assets/site.js?v=20261227a"></script>
+</body>
 </html>
